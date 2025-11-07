@@ -1,0 +1,22 @@
+*{
+    font-family: "Oswald", sans-serif; 
+}
+
+.bg-image{
+    background-image:url('./pexels-cristian-rojas-7613556\ \(1\).jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 700px;
+
+}
+
+.menu{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:1rem;
+
+}
+    .card:hover{
+        transform:translateY(.spx);
+    }
